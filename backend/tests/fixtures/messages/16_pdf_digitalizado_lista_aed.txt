@@ -1,0 +1,3 @@
+ALGORITMOS E ESTRUTURAS DE DADOS
+Lista de Exercícios 3 — Árvores
+Data de entrega: 17/12/2026

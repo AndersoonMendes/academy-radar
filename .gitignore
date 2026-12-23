@@ -1,0 +1,34 @@
+# Segredos e ambiente
+.env
+.env.local
+backend/.env
+
+# Uploads locais (mantém só a pasta)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/tests/.uploads/
+.ruff_cache/
+
+# Node / Next
+node_modules/
+.next/
+out/
+frontend/public/sw.js
+frontend/public/sw.js.map
+frontend/public/swe-worker*
+
+# Ferramentas locais
+.claude/
+.agents/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
